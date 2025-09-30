@@ -1,0 +1,57 @@
+body {
+    background-color:black;
+}
+
+h1 {
+    text-align: center;
+    color:white;
+    font-family:'Courier New', Courier, monospace;
+}
+
+#HoverTypeShi:hover {
+    color:red;
+    cursor: pointer;
+}
+
+#hr1 {
+    border: 1px solid;
+    color:rgb(200, 0, 0)
+}
+
+.img1 {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.img2 {
+    width:300px;
+    height:300px;
+    display: block;
+    margin: auto;
+}
+
+.p1 {
+    color:white;
+    font-family:'Courier New', Courier, monospace;    
+}
+
+.colorchg {
+    background-color: rgb(255, 1, 1);
+}
+
+.b1 {
+    background-color: black;
+    border: 2px solid rgb(147, 0, 0);
+    color:red;
+    width:250px;
+    height:45px;
+    margin-left:auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.b1:hover {
+    background-color: rgb(131, 40, 40);
+    color: white;
+    cursor: pointer;
+}
